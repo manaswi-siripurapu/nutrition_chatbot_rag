@@ -1,0 +1,7 @@
+
+data\json\*
+data\pdf\*
+data\csv\*
+
+venv
+# data\json\FoodData_Central_foundation_food_json_2025-04-24.json
